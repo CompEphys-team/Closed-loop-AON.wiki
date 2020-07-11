@@ -1,4 +1,4 @@
-Instructions for using demo scripts.
+### **Instructions for installing demo scripts**
 
 **AcquisitionDemo.bsh**: Installation and description
 
@@ -9,6 +9,6 @@ Pictures captured with demo camera are sine wave gratings with different spatial
 **AnalysisDemo.py**: Installation and description
 
 
-### How-to: Running the Acquisition and Analysis pipeline
+### **How-to: Running the Acquisition and Analysis pipeline**
 
 
