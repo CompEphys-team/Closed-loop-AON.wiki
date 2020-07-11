@@ -1,4 +1,4 @@
-**MicroManager**: https://micro-manager.org
+**[MicroManager](https://micro-manager.org)**:
 
 
 _Used for hardware control._ We couple our sCMOS Hamamatsu ORCA-Flash2.8 camera with MicroManager and perform fluorescence imaging. MicroManager has scripting option which gives user the power to further extend its capabilities. For purpose of closed-loop experiment, we have constructed a script for fast image acquisition and simultaneous communication between MicroManager and image analysis software (see CaImAn below).
