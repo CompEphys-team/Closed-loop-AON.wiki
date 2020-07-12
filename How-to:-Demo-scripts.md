@@ -15,7 +15,12 @@ Image analysis is done by OnACID, online algorithm for processing streaming fram
 
 ### How-to: Running the Acquisition and Analysis pipeline
 
-MicroManager and CaImAn/python communicate via channels which fist have to be opened. This was set to be done from python environment, therefore, **first** start AnalysisDemo.py script and **only then** start the AcquisitionDemo.bsh protocol. There are multiple crucial steps in full pipeline execution:
+MicroManager and CaImAn/python communicate via channels which fist have to be opened. This was set to be done from python environment, therefore, **first** start _AnalysisDemo.py_ script and **only then** start the _AcquisitionDemo.bsh_ protocol. There are multiple crucial steps in full pipeline execution:
 
-1. 
+1. MM captures user-defined _n_ number of frames for initialisation of OnACID,
+2. MM sends message to CaImAn that frames are captured and initialisation can start,
+3. CaImAn uses OnACID algorithm and user-defined parameters to initialise,
+4. CaImAn sends message to MM after initialisation is over and high-speed acquisition can start,
+5. MM starts acquisition and notifies CaImAn to start processing newly acquired frames (from MultiTiff file where MM is putting them),
+6. CaImAn and MM work in synchrony during which CaImAn should output fluorescence values calculated for every processed frame _(this feature is currently unavailable and we are awaiting for future CaImAn updates to gain access to streaming data)_.
 
