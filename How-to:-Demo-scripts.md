@@ -26,3 +26,5 @@ MicroManager and CaImAn/python communicate via channels which fist have to be op
 (_6. CaImAn and MM work in synchrony during which CaImAn should output fluorescence values calculated for every processed frame; this feature is currently unavailable and we are awaiting for future CaImAn updates to gain access to streaming data_)
 
 Note that, due to MM being coupled to demo camera, steps 1. and 5. will indeed perform image acquisition, but this will not be used by CaImAn. Rather, during these steps OnACID will initialise on first _n_ number of frames from demo movie (step 1), and will later process rest of the frames in online fashion (step 5). 
+
+For mode details on how to use demo files, have a look at my tutorial: https://www.loom.com/share/c9dda37411554f0eab09cf5d7e393ecb
