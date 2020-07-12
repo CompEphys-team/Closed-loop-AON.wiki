@@ -21,6 +21,7 @@ MicroManager and CaImAn/python communicate via channels which fist have to be op
 2. MM sends message to CaImAn that frames are captured and initialisation can start,
 3. CaImAn uses OnACID algorithm and user-defined parameters to initialise,
 4. CaImAn sends message to MM after initialisation is over and high-speed acquisition can start,
-5. MM starts acquisition and notifies CaImAn to start processing newly acquired frames (from MultiTiff file where MM is putting them),
-6. CaImAn and MM work in synchrony during which CaImAn should output fluorescence values calculated for every processed frame _(this feature is currently unavailable and we are awaiting for future CaImAn updates to gain access to streaming data)_.
+5. MM starts acquisition of user-defined _n_ number of frames and notifies CaImAn to start processing newly acquired frames (from MultiTiff file where MM is putting them),
+(_6. CaImAn and MM work in synchrony during which CaImAn should output fluorescence values calculated for every processed frame; this feature is currently unavailable and we are awaiting for future CaImAn updates to gain access to streaming data_)
 
+Note that, due to MM being coupled to demo camera, steps 1. and 5. will indeed perform image acquisition, but this will not be used by CaImAn. Rather, during these steps OnACID will initialise on first _n_ number of frames from demo movie (step 1), and will later process rest of the frames in online fashion (step 5).
